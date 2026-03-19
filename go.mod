@@ -9,7 +9,8 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.3.0
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
 	github.com/stretchr/testify v1.11.1
-	google.golang.org/grpc v1.77.0
+	github.com/tx7do/kratos-authn/engine/jwt v1.1.9
+	google.golang.org/grpc v1.79.3
 )
 
 require (
